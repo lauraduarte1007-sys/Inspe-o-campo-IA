@@ -23,3 +23,7 @@ Na tela inicial, o botão **Acompanhamento das anomalias** abre todas as anomali
 Itens de bom estado e pontos cegos não contam como anomalias. Uma anomalia concluída deixa de contar como prazo vencido na lista de inspeções.
 
 Sem sinal, a cópia continua funcionando: os pedidos para a IA ficam na fila e são feitos quando a internet volta. Se a cota grátis do dia acabar, os itens também ficam na fila e a IA os analisa quando a cota renovar (de madrugada).
+
+## Câmera com zoom
+
+A câmera do app tem zoom: afaste dois dedos na imagem (pinça) ou toque nos botões 1×, 2×… acima do disparador. Quando o navegador libera o zoom da própria câmera do celular (Chrome no Android), o app usa esse zoom, que mantém a qualidade. Nos outros casos, o app amplia o centro da imagem até 3×, e a foto sai com o mesmo recorte que aparece na tela. O zoom volta a 1× sempre que a câmera é aberta.
