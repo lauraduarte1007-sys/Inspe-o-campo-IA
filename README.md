@@ -27,3 +27,7 @@ Sem sinal, a cópia continua funcionando: os pedidos para a IA ficam na fila e s
 ## Câmera com zoom
 
 A câmera do app tem zoom: afaste dois dedos na imagem (pinça) ou toque nos botões 1×, 2×… acima do disparador. Quando o navegador libera o zoom da própria câmera do celular (Chrome no Android), o app usa esse zoom, que mantém a qualidade. Nos outros casos, o app amplia o centro da imagem até 3×, e a foto sai com o mesmo recorte que aparece na tela. O zoom volta a 1× sempre que a câmera é aberta.
+
+## Limite de fotos
+
+Cada inspeção leva até 4 fotos gerais do ativo, e cada item, até 2 fotos. Se forem escolhidas mais fotos na galeria, as que passam do limite ficam de fora, com um aviso na tela. Itens registrados antes desse limite, com mais de 2 fotos, continuam com todas as fotos no app, mas a planilha leva só as 2 primeiras; o item e a aba Relatório avisam.
